@@ -1,0 +1,4 @@
+interface:
+  display_name: "MYRA Android Assistant Builder"
+  short_description: "Build native premium Android AI voice assistants."
+  default_prompt: "Use the MYRA Android Assistant Builder skill to design or repair a native Android personal voice assistant, with verified voice and device-control behavior."
